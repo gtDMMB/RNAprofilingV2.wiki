@@ -2,7 +2,7 @@
 
 Click on the root node (highest oval or square) of the diagram and 
 then click on the "Download all structures in selection" button. The 
-samples will download in the .gtboltz format. This can be used to 
+samples will download in the .dot format. This can be used to 
 generate a new webpage with different options by selecting upload 
 sample and setting the sample file type to dot. 
 
